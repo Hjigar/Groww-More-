@@ -6,131 +6,178 @@
     <title>Groww More - Google Business Optimization</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-color: #f0f7f4;
             color: #333;
+            line-height: 1.6;
         }
         header {
-            background-color: #4CAF50;
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://thumbs.dreamstime.com/b/ascending-arrow-driving-business-growth-startup-to-success-gradient-background-conceptual-image-illustrating-depicted-398023007.jpg') center/cover no-repeat;
             color: white;
             text-align: center;
-            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .logo-main {
+            max-width: 220px;
+            margin-bottom: 20px;
+            border-radius: 50%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
         }
         header h1 {
-            margin: 0;
-            font-size: 2.5em;
+            font-size: 4em;
+            margin: 10px 0;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
         }
         header p {
-            font-size: 1.2em;
+            font-size: 1.8em;
+            margin: 0;
         }
-        .logo {
-            max-width: 200px;
-            margin-bottom: 20px;
+        .tagline {
+            font-size: 1.4em;
+            margin-top: 10px;
+            opacity: 0.9;
         }
         section {
-            padding: 40px 20px;
+            padding: 80px 20px;
             max-width: 1200px;
             margin: 0 auto;
         }
         #about {
-            background-color: white;
+            background: white;
+            border-radius: 15px;
+            margin:  -100px auto 60px;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 -10px 40px rgba(0,0,0,0.1);
+            padding: 60px 30px;
         }
         #services {
-            background-color: #e8f5e9;
+            background: linear-gradient(to bottom, #e8f5e9, #ffffff);
         }
-        #contact {
-            background-color: white;
+        .logo-secondary {
+            max-width: 180px;
+            display: block;
+            margin: 0 auto 40px;
         }
         h2 {
-            color: #4CAF50;
+            color: #2e7d32;
             text-align: center;
+            font-size: 2.8em;
+            margin-bottom: 40px;
         }
         ul {
-            list-style-type: disc;
-            padding-left: 40px;
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
         }
-        form {
-            max-width: 600px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
+        li {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s;
         }
-        label {
-            margin-top: 10px;
+        li:hover {
+            transform: translateY(-10px);
         }
-        input, textarea {
-            padding: 10px;
-            margin-top: 5px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
-        button {
-            margin-top: 20px;
-            padding: 10px;
-            background-color: #4CAF50;
-            color: white;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #45a049;
-        }
-        footer {
-            background-color: #333;
+        #contact {
+            background: #2e7d32;
             color: white;
             text-align: center;
-            padding: 20px;
-            margin-top: 20px;
+        }
+        form {
+            max-width: 700px;
+            margin: 40px auto 0;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+        }
+        button {
+            padding: 15px 40px;
+            background: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #388e3c;
+        }
+        footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        section > * {
+            animation: fadeIn 1s ease-out;
         }
     </style>
 </head>
 <body>
 
     <header>
-        <!-- Replace the src with the actual path to your logo image. You can use one of the uploaded logos by saving it and uploading to your hosting. -->
-        <img src="logo.png" alt="Groww More Logo" class="logo">
+        <img src="https://www.shutterstock.com/image-vector/leaf-arrow-logo-letter-g-260nw-2631620915.jpg" alt="Groww More Main Logo" class="logo-main">
         <h1>Groww More</h1>
         <p>Google Business Optimization</p>
+        <div class="tagline">Grow Your Business More with Expert Google Profile Management</div>
     </header>
 
     <section id="about">
-        <h2>About Us</h2>
-        <p>Groww More is dedicated to helping businesses optimize their Google Business Profiles for maximum visibility and growth. We specialize in local SEO, review management, and enhancing your online presence to attract more clients.</p>
+        <h2>About Groww More</h2>
+        <p>We help local businesses dominate Google Search by optimizing Google Business Profiles. From perfect setup to review management and regular posts – we make sure more customers find and choose YOU!</p>
     </section>
 
     <section id="services">
-        <h2>Our Services</h2>
+        <img src="https://media.aiclips.net/aiclips/aiclips/files/items/vobdbdxbl2eo/kTsn6FKMbpywbZh_1758801140.webp" alt="Growth Graph Logo" class="logo-secondary">
+        <h2>Our Powerful Services</h2>
         <ul>
-            <li>Google My Business Setup and Optimization</li>
-            <li>Local SEO Strategies</li>
-            <li>Review Generation and Management</li>
-            <li>Content Creation for Posts and Updates</li>
-            <li>Analytics and Performance Tracking</li>
+            <li>Complete Google Business Profile Setup & Verification</li>
+            <li>Advanced Local SEO Optimization</li>
+            <li>Review Generation & Management Strategies</li>
+            <li>Regular Posts, Photos & Updates</li>
+            <li>Performance Analytics & Monthly Reports</li>
+            <li>Competitor Analysis & Ranking Improvement</li>
         </ul>
     </section>
 
     <section id="contact">
-        <h2>Contact Us</h2>
-        <p>Interact with us by filling out the form below. We'll get back to you soon!</p>
-        <form action="https://formspree.io/f/your-form-id" method="POST"> <!-- Replace with your actual form handler, e.g., Formspree or your backend -->
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
-
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-
+        <h2>Get In Touch – Let's Grow Together!</h2>
+        <p>Fill the form below and we'll contact you within 24 hours.</p>
+        <form action="https://formspree.io/f/your-form-id" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="tel" name="phone" placeholder="Your Phone Number" required>
+            <textarea name="message" rows="6" placeholder="Tell us about your business and what you need..." required></textarea>
             <button type="submit">Send Message</button>
         </form>
     </section>
 
     <footer>
-        <p>&copy; 2026 Groww More. All rights reserved.</p>
+        <p>&copy; 2026 Groww More. All Rights Reserved. | Maharashtra, India</p>
     </footer>
 
 </body>
